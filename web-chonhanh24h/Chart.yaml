@@ -1,0 +1,6 @@
+﻿apiVersion: v2
+name: web-chonhanh24h
+description: Next.js 16 frontend web app for chonhanh24h
+type: application
+version: 0.1.0
+appVersion: "0.0.1"

@@ -1,0 +1,3 @@
+﻿image:
+  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/core-service"
+  tag: "latest"

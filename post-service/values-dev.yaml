@@ -1,0 +1,8 @@
+﻿image:
+  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/post-service"
+  tag: "latest"
+serviceAccount:
+  annotations:
+    eks.amazonaws.com/role-arn: "<POST_SERVICE_ROLE_ARN>"
+secrets:
+  AWS_S3_BUCKET: "chonhanh24h-dev-post-images"

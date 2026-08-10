@@ -1,0 +1,6 @@
+﻿apiVersion: v2
+name: auth-service
+description: NestJS Auth Service — TCP, JWT/login/register, MongoDB+Redis+RabbitMQ
+type: application
+version: 0.1.0
+appVersion: "0.0.1"

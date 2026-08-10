@@ -1,0 +1,63 @@
+﻿replicaCount: 2
+image:
+  repository: ""
+  pullPolicy: IfNotPresent
+  tag: "latest"
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "web-chonhanh24h"
+service:
+  type: ClusterIP
+  port: 3000
+ingress:
+  enabled: true
+  className: "alb"
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
+    alb.ingress.kubernetes.io/ssl-redirect: "443"
+    alb.ingress.kubernetes.io/healthcheck-path: /
+  hosts:
+    - host: chonhanh24h.com
+      paths:
+        - path: /
+          pathType: Prefix
+    - host: www.chonhanh24h.com
+      paths:
+        - path: /
+          pathType: Prefix
+  tls: []
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+autoscaling:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70
+env:
+  PORT: "3000"
+  NEXT_PUBLIC_API_URL: "https://api.chonhanh24h.com"
+secrets: {}
+livenessProbe:
+  httpGet:
+    path: /
+    port: 3000
+  initialDelaySeconds: 30
+  periodSeconds: 15
+readinessProbe:
+  httpGet:
+    path: /
+    port: 3000
+  initialDelaySeconds: 10
+  periodSeconds: 5
+nodeSelector: {}
+tolerations: []
+affinity: {}

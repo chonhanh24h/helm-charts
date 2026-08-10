@@ -1,0 +1,44 @@
+﻿replicaCount: 1
+image:
+  repository: ""
+  pullPolicy: IfNotPresent
+  tag: "latest"
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "post-service"
+service:
+  type: ClusterIP
+  port: 3003
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+env:
+  PORT: "3003"
+  AWS_REGION: "ap-southeast-2"
+  CORE_SERVICE_HOST: "core-service"
+  CORE_SERVICE_PORT: "3002"
+secrets:
+  MONGODB_URI: ""
+  AWS_S3_BUCKET: ""
+livenessProbe:
+  tcpSocket:
+    port: 3003
+  initialDelaySeconds: 30
+  periodSeconds: 15
+readinessProbe:
+  tcpSocket:
+    port: 3003
+  initialDelaySeconds: 10
+  periodSeconds: 5
+nodeSelector: {}
+tolerations: []
+affinity: {}

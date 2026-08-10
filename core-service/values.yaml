@@ -1,0 +1,41 @@
+﻿replicaCount: 1
+image:
+  repository: ""
+  pullPolicy: IfNotPresent
+  tag: "latest"
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "core-service"
+service:
+  type: ClusterIP
+  port: 3002
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+env:
+  PORT: "3002"
+secrets:
+  MONGODB_URI: ""
+  REDIS_URL: ""
+livenessProbe:
+  tcpSocket:
+    port: 3002
+  initialDelaySeconds: 30
+  periodSeconds: 15
+readinessProbe:
+  tcpSocket:
+    port: 3002
+  initialDelaySeconds: 10
+  periodSeconds: 5
+nodeSelector: {}
+tolerations: []
+affinity: {}

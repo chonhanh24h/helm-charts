@@ -1,0 +1,23 @@
+﻿image:
+  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/api-gateway"
+  tag: "latest"
+replicaCount: 3
+ingress:
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
+    alb.ingress.kubernetes.io/ssl-redirect: "443"
+    alb.ingress.kubernetes.io/healthcheck-path: /health
+    alb.ingress.kubernetes.io/certificate-arn: "<ACM_CERT_ARN>"
+autoscaling:
+  minReplicas: 3
+  maxReplicas: 8
+resources:
+  limits:
+    cpu: 1000m
+    memory: 1Gi
+  requests:
+    cpu: 200m
+    memory: 256Mi

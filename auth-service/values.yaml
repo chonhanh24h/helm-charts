@@ -1,0 +1,44 @@
+﻿replicaCount: 1
+image:
+  repository: ""
+  pullPolicy: IfNotPresent
+  tag: "latest"
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "auth-service"
+service:
+  type: ClusterIP
+  port: 3001
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+env:
+  PORT: "3001"
+secrets:
+  JWT_SECRET: ""
+  REQUEST_REGISTER_OTP_SECRET: ""
+  MONGODB_URI: ""
+  REDIS_URL: ""
+  RABBITMQ_URL: ""
+livenessProbe:
+  tcpSocket:
+    port: 3001
+  initialDelaySeconds: 30
+  periodSeconds: 15
+readinessProbe:
+  tcpSocket:
+    port: 3001
+  initialDelaySeconds: 10
+  periodSeconds: 5
+nodeSelector: {}
+tolerations: []
+affinity: {}

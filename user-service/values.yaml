@@ -1,0 +1,42 @@
+﻿replicaCount: 1
+image:
+  repository: ""
+  pullPolicy: IfNotPresent
+  tag: "latest"
+serviceAccount:
+  create: true
+  annotations: {}
+  name: "user-service"
+service:
+  type: ClusterIP
+  port: 3005
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+env:
+  PORT: "3005"
+  POST_SERVICE_HOST: "post-service"
+  POST_SERVICE_PORT: "3003"
+secrets:
+  MONGODB_URI: ""
+livenessProbe:
+  tcpSocket:
+    port: 3005
+  initialDelaySeconds: 30
+  periodSeconds: 15
+readinessProbe:
+  tcpSocket:
+    port: 3005
+  initialDelaySeconds: 10
+  periodSeconds: 5
+nodeSelector: {}
+tolerations: []
+affinity: {}
