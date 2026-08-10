@@ -3,6 +3,6 @@
   tag: "latest"
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "<POST_SERVICE_ROLE_ARN>"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-post-service"
 secrets:
   AWS_S3_BUCKET: "chonhanh24h-dev-post-images"

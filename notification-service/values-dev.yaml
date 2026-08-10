@@ -3,4 +3,4 @@
   tag: "latest"
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "<NOTIFICATION_SERVICE_ROLE_ARN>"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-notification-service"
