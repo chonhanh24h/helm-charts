@@ -1,6 +1,6 @@
 ﻿image:
   repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/auth-service"
-  tag: "latest"
+  tag: "sha-21a8276"
 
 externalSecrets:
   enabled: true
