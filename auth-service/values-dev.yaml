@@ -1,3 +1,11 @@
 ﻿image:
   repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/auth-service"
   tag: "latest"
+
+externalSecrets:
+  enabled: true
+  remoteSecretName: "chonhanh24h/dev/auth-service"
+
+serviceAccount:
+  annotations:
+    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-auth-service"

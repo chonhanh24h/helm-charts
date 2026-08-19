@@ -4,5 +4,7 @@
 serviceAccount:
   annotations:
     eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-post-service"
-secrets:
-  AWS_S3_BUCKET: "chonhanh24h-dev-post-images"
+
+externalSecrets:
+  enabled: true
+  remoteSecretName: "chonhanh24h/dev/post-service"

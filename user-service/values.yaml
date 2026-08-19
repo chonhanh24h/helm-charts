@@ -25,8 +25,16 @@ env:
   PORT: "3005"
   POST_SERVICE_HOST: "post-service"
   POST_SERVICE_PORT: "3003"
-secrets:
-  MONGODB_URI: ""
+# Plain K8s Secret values (used when externalSecrets.enabled=false, e.g. local dev)
+secrets: {}
+
+# AWS Secrets Manager via External Secrets Operator
+externalSecrets:
+  enabled: false
+  secretStoreName: "aws-secrets-manager"
+  secretStoreKind: "ClusterSecretStore"
+  remoteSecretName: ""   # e.g. "{project}/{env}/{service-name}"
+  refreshInterval: "1h"
 livenessProbe:
   tcpSocket:
     port: 3005

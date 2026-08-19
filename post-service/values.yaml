@@ -26,9 +26,16 @@ env:
   AWS_REGION: "ap-southeast-2"
   CORE_SERVICE_HOST: "core-service"
   CORE_SERVICE_PORT: "3002"
-secrets:
-  MONGODB_URI: ""
-  AWS_S3_BUCKET: ""
+# Plain K8s Secret values (used when externalSecrets.enabled=false, e.g. local dev)
+secrets: {}
+
+# AWS Secrets Manager via External Secrets Operator
+externalSecrets:
+  enabled: false
+  secretStoreName: "aws-secrets-manager"
+  secretStoreKind: "ClusterSecretStore"
+  remoteSecretName: ""   # e.g. "{project}/{env}/{service-name}"
+  refreshInterval: "1h"
 livenessProbe:
   tcpSocket:
     port: 3003

@@ -23,12 +23,16 @@ resources:
     memory: 128Mi
 env:
   PORT: "3001"
-secrets:
-  JWT_SECRET: ""
-  REQUEST_REGISTER_OTP_SECRET: ""
-  MONGODB_URI: ""
-  REDIS_URL: ""
-  RABBITMQ_URL: ""
+# Plain K8s Secret values (used when externalSecrets.enabled=false, e.g. local dev)
+secrets: {}
+
+# AWS Secrets Manager via External Secrets Operator
+externalSecrets:
+  enabled: false
+  secretStoreName: "aws-secrets-manager"
+  secretStoreKind: "ClusterSecretStore"
+  remoteSecretName: ""   # e.g. "chonhanh24h/dev/auth-service"
+  refreshInterval: "1h"
 livenessProbe:
   tcpSocket:
     port: 3001

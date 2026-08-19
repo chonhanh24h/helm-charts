@@ -23,9 +23,16 @@ resources:
     memory: 128Mi
 env:
   PORT: "3002"
-secrets:
-  MONGODB_URI: ""
-  REDIS_URL: ""
+# Plain K8s Secret values (used when externalSecrets.enabled=false, e.g. local dev)
+secrets: {}
+
+# AWS Secrets Manager via External Secrets Operator
+externalSecrets:
+  enabled: false
+  secretStoreName: "aws-secrets-manager"
+  secretStoreKind: "ClusterSecretStore"
+  remoteSecretName: ""   # e.g. "{project}/{env}/{service-name}"
+  refreshInterval: "1h"
 livenessProbe:
   tcpSocket:
     port: 3002
