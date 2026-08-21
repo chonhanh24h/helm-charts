@@ -14,6 +14,9 @@ ingress:
 autoscaling:
   minReplicas: 1
   maxReplicas: 3
+externalSecrets:
+  enabled: true
+  remoteSecretName: "chonhanh24h/dev/api-gateway"
 env:
   PORT: "3000"
   AUTH_SERVICE_HOST: "auth-service-dev"
