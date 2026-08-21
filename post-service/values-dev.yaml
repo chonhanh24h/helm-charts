@@ -8,3 +8,6 @@ serviceAccount:
 externalSecrets:
   enabled: true
   remoteSecretName: "chonhanh24h/dev/post-service"
+env:
+  CORE_SERVICE_HOST: "core-service-dev"
+  CORE_SERVICE_PORT: "3002"
