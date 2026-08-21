@@ -14,3 +14,13 @@ ingress:
 autoscaling:
   minReplicas: 1
   maxReplicas: 3
+env:
+  PORT: "3000"
+  AUTH_SERVICE_HOST: "auth-service-dev"
+  AUTH_SERVICE_PORT: "3001"
+  CORE_SERVICE_HOST: "core-service-dev"
+  CORE_SERVICE_PORT: "3002"
+  POST_SERVICE_HOST: "post-service-dev"
+  POST_SERVICE_PORT: "3003"
+  USER_SERVICE_HOST: "user-service-dev"
+  USER_SERVICE_PORT: "3005"
