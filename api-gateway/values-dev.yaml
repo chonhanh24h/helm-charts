@@ -17,6 +17,9 @@ autoscaling:
 externalSecrets:
   enabled: true
   remoteSecretName: "chonhanh24h/dev/api-gateway"
+serviceAccount:
+  annotations:
+    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-api-gateway"
 env:
   PORT: "3000"
   AUTH_SERVICE_HOST: "auth-service-dev"
