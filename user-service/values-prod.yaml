@@ -1,4 +1,4 @@
 ﻿image:
-  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/user-service"
+  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/user-service"
   tag: "latest"
 replicaCount: 2

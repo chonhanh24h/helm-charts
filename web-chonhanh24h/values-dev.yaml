@@ -1,5 +1,5 @@
 ﻿image:
-  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/web-chonhanh24h"
+  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/web-chonhanh24h"
   tag: "sha-a6abb4d"
 replicaCount: 1
 ingress:
@@ -10,7 +10,7 @@ ingress:
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
     alb.ingress.kubernetes.io/ssl-redirect: "443"
     alb.ingress.kubernetes.io/healthcheck-path: /
-    alb.ingress.kubernetes.io/certificate-arn: "arn:aws:acm:ap-southeast-2:678419967559:certificate/3c1c1c16-18c9-4f53-9229-572e26d1c0d3"
+    alb.ingress.kubernetes.io/certificate-arn: "arn:aws:acm:ap-southeast-2:323708468331:certificate/3c1c1c16-18c9-4f53-9229-572e26d1c0d3"
 autoscaling:
   minReplicas: 1
   maxReplicas: 3

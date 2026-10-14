@@ -1,5 +1,5 @@
 ﻿image:
-  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/core-service"
+  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/core-service"
   tag: "sha-0e257e5"
 
 externalSecrets:
@@ -8,4 +8,4 @@ externalSecrets:
 
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-core-service"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-core-service"

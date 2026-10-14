@@ -1,9 +1,9 @@
 ﻿image:
-  repository: "678419967559.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/post-service"
+  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/post-service"
   tag: "sha-5384cd0"
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "arn:aws:iam::678419967559:role/chonhanh24h-dev-post-service"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-post-service"
 
 externalSecrets:
   enabled: true
