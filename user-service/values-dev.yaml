@@ -1,6 +1,6 @@
 ﻿image:
   repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/user-service"
-  tag: "latest"
+  tag: "sha-5d5b0cb"
 
 externalSecrets:
   enabled: true
@@ -9,7 +9,7 @@ externalSecrets:
 serviceAccount:
   annotations:
     eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-user-service"
-  tag: "sha-ccc0e2d"
+  tag: "sha-5d5b0cb"
 env:
   POST_SERVICE_HOST: "post-service-dev"
   POST_SERVICE_PORT: "3003"
