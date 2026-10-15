@@ -9,3 +9,7 @@ externalSecrets:
 serviceAccount:
   annotations:
     eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-auth-service"
+
+env:
+  NOTIFICATION_SERVICE_HOST: "notification-service-dev"
+  NOTIFICATION_SERVICE_PORT: "3006"
