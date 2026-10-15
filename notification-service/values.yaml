@@ -26,7 +26,7 @@ env:
   AWS_REGION: "ap-southeast-2"
 secrets:
   RABBITMQ_URL: ""
-  SES_SENDER_EMAIL: "noreply@chonhanh24h.com"
+  SES_SENDER_EMAIL: ""
 livenessProbe:
   tcpSocket:
     port: 3006

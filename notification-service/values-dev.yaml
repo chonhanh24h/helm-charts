@@ -4,3 +4,5 @@
 serviceAccount:
   annotations:
     eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-notification-service"
+secrets:
+  SES_SENDER_EMAIL: "noreply.chonhanh24h@gmail.com"
