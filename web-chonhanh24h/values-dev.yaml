@@ -1,6 +1,6 @@
 ﻿image:
   repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/web-chonhanh24h"
-  tag: "sha-3f650f4"
+  tag: "sha-3803bca"
 replicaCount: 1
 ingress:
   annotations:
