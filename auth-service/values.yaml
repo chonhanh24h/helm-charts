@@ -23,6 +23,8 @@ resources:
     memory: 128Mi
 env:
   PORT: "3001"
+  NOTIFICATION_SERVICE_HOST: "notification-service"
+  NOTIFICATION_SERVICE_PORT: "3006"
 # Plain K8s Secret values (used when externalSecrets.enabled=false, e.g. local dev)
 secrets: {}
 
