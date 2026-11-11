@@ -1,5 +1,5 @@
 ﻿image:
-  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/auth-service"
+  repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/auth-service"
   tag: "sha-c537134"
 
 externalSecrets:
@@ -8,7 +8,7 @@ externalSecrets:
 
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-auth-service"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::938206616645:role/chonhanh24h-dev-auth-service"
 
 env:
   NOTIFICATION_SERVICE_HOST: "notification-service-dev"

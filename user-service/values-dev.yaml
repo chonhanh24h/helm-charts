@@ -1,5 +1,5 @@
 ﻿image:
-  repository: "323708468331.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/user-service"
+  repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/user-service"
   tag: "sha-8a2d01b"
 
 externalSecrets:
@@ -8,7 +8,7 @@ externalSecrets:
 
 serviceAccount:
   annotations:
-    eks.amazonaws.com/role-arn: "arn:aws:iam::323708468331:role/chonhanh24h-dev-user-service"
+    eks.amazonaws.com/role-arn: "arn:aws:iam::938206616645:role/chonhanh24h-dev-user-service"
   tag: "sha-8a2d01b"
 env:
   POST_SERVICE_HOST: "post-service-dev"
