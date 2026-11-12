@@ -1,16 +1,17 @@
-﻿image:
+image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/api-gateway"
   tag: "sha-5bc6b3b"
 replicaCount: 1
 ingress:
   annotations:
     kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/group.name: chonhanh24h-dev
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTP": 80}, {"HTTPS": 443}]'
     alb.ingress.kubernetes.io/ssl-redirect: "443"
     alb.ingress.kubernetes.io/healthcheck-path: /health
-    alb.ingress.kubernetes.io/certificate-arn: "arn:aws:acm:ap-southeast-2:938206616645:certificate/f8406102-cd9d-484e-a772-dce558ac7180"
+    alb.ingress.kubernetes.io/certificate-arn: "arn:aws:acm:ap-southeast-2:938206616645:certificate/fa28cb7f-d450-4a47-aab7-946959fe257b"
 autoscaling:
   minReplicas: 1
   maxReplicas: 3
