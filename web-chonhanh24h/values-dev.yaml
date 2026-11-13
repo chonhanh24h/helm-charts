@@ -1,6 +1,6 @@
 image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/web-chonhanh24h"
-  tag: "latest"
+  tag: "sha-430df4b"
   pullPolicy: Always
 replicaCount: 1
 ingress:
