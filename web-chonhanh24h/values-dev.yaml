@@ -17,4 +17,5 @@ autoscaling:
   minReplicas: 1
   maxReplicas: 3
 env:
+  API_SERVER_URL: "http://api-gateway-dev:3000"
   NEXT_PUBLIC_API_URL: "https://api.chonhanh24h.com"
