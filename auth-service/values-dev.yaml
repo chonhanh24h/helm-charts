@@ -1,6 +1,7 @@
 ﻿image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/auth-service"
   tag: "latest"
+  pullPolicy: Always
 
 externalSecrets:
   enabled: true
