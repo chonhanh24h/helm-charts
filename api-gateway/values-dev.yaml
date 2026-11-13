@@ -1,6 +1,6 @@
 image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/api-gateway"
-  tag: "sha-5bc6b3b"
+  tag: "latest"
 replicaCount: 1
 ingress:
   annotations:
