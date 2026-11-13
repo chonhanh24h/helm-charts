@@ -12,3 +12,4 @@ externalSecrets:
 env:
   CORE_SERVICE_HOST: "core-service-dev"
   CORE_SERVICE_PORT: "3002"
+  AWS_S3_BUCKET: "chonhanh24h-dev-post-images-v3"
