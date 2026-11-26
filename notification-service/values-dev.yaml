@@ -1,6 +1,6 @@
 ﻿image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/notification-service"
-  tag: "latest"
+  tag: "sha-c8b7606"
   pullPolicy: Always
 serviceAccount:
   annotations:
