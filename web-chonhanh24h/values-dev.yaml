@@ -19,3 +19,4 @@ autoscaling:
 env:
   API_SERVER_URL: "http://api-gateway-dev:3000"
   NEXT_PUBLIC_API_URL: "https://api.chonhanh24h.com"
+  NEXT_PUBLIC_S3_POST_IMAGES_URL: "https://chonhanh24h-dev-post-images-v3.s3.ap-southeast-2.amazonaws.com"
