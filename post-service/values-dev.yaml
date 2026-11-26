@@ -1,6 +1,6 @@
 ﻿image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/post-service"
-  tag: "sha-8a89d89"
+  tag: "sha-c5045e1"
   pullPolicy: Always
 serviceAccount:
   annotations:
