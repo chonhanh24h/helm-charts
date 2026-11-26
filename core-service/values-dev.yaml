@@ -1,6 +1,6 @@
 ﻿image:
   repository: "938206616645.dkr.ecr.ap-southeast-2.amazonaws.com/chonhanh24h/core-service"
-  tag: "latest"
+  tag: "sha-7c16f2f"
   pullPolicy: Always
 
 externalSecrets:
